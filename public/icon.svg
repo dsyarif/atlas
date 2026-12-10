@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <clipPath id="atlas-badge">
+      <rect width="64" height="64" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#atlas-badge)">
+    <rect width="64" height="64" fill="#0F2958" />
+    <rect x="0" y="0" width="16" height="8" fill="#D94326" />
+    <rect x="16" y="0" width="16" height="8" fill="#9F1239" />
+    <rect x="32" y="0" width="16" height="8" fill="#0369A1" />
+    <rect x="48" y="0" width="16" height="8" fill="#C27803" />
+    <path
+      fill="#FFFFFF"
+      fill-rule="evenodd"
+      d="M18.5 21H24.5L33 51H27.5L25.7 44.5H17.3L15.5 51H10L18.5 21ZM21.5 28.5L18.6 39.5H24.4L21.5 28.5Z"
+    />
+    <path
+      fill="#FFFFFF"
+      d="M34 21H54V26.5H46.75V51H41.25V26.5H34V21Z"
+    />
+  </g>
+</svg>

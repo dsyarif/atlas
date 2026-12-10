@@ -56,9 +56,17 @@ Buka `http://localhost:3000` di browser.
 
 ---
 
-## Deploy ke GitHub & Vercel
+## Deploy ke GitHub & Vercel (dengan Supabase Cloud)
 
-1. Push seluruh repository ini ke GitHub.
+1. Push seluruh repository ini ke GitHub (file `.env.local` otomatis diabaikan oleh `.gitignore`).
 2. Buka [Vercel](https://vercel.com), pilih **Add New Project**, lalu hubungkan ke repository GitHub Anda.
-3. Framework preset otomatis terdeteksi sebagai **Next.js**.
+3. Pada bagian **Environment Variables**, tambahkan 2 variabel berikut:
+   - `NEXT_PUBLIC_SUPABASE_URL` = URL proyek Supabase Anda
+   - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` = Publishable Key proyek Supabase Anda
 4. Klik **Deploy**.
+
+### Arsitektur Keamanan Database Supabase
+
+- Seluruh tabel publik (`atlas_settings`, `atlas_indicators`, `atlas_targets`, `atlas_realisasi`) mengaktifkan **Row Level Security (RLS)** dengan akses baca saja dari API publik.
+- Akun (`private.atlas_accounts` dengan hashing PIN `bcrypt`) dan sesi (`private.atlas_sessions`) disimpan pada skema `private` yang tidak terekspos ke Data API.
+- Seluruh operasi tulis/ubah data diproses melalui fungsi RPC PostgreSQL terverifikasi sesi dan peran (`Admin Renval` vs `Operator Bidang`) serta periode input aktif.

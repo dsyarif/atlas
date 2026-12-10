@@ -18,6 +18,7 @@ import { BidangType, SignatureAlign, TteMode, UserAccount } from "@/types/sdgs";
 export default function PengaturanPage() {
   const {
     db,
+    dataSource,
     currentUser,
     isPeriodActiveForInput,
     toggleInputPeriod,
@@ -542,7 +543,9 @@ export default function PengaturanPage() {
               <tr>
                 <th className="px-3 py-2.5 font-semibold">Nama Tampilan</th>
                 <th className="px-3 py-2.5 font-semibold">Username</th>
-                <th className="px-3 py-2.5 font-semibold">PIN</th>
+                <th className="px-3 py-2.5 font-semibold">
+                  {dataSource === "supabase" ? "PIN Baru (Opsional)" : "PIN"}
+                </th>
                 <th className="px-3 py-2.5 font-semibold">Peran</th>
                 <th className="px-3 py-2.5 font-semibold">Bidang</th>
               </tr>
@@ -580,10 +583,13 @@ export default function PengaturanPage() {
                       aria-label={`PIN ${u.displayName}`}
                       disabled={!isAdmin}
                       value={u.pin}
+                      placeholder={
+                        dataSource === "supabase" ? "Kosongkan jika tetap" : ""
+                      }
                       onChange={(e) =>
                         handleUserChange(idx, "pin", e.target.value)
                       }
-                      className="min-h-[36px] px-2.5 py-1.5 rounded-lg border border-slate-300 w-24 font-mono disabled:bg-slate-50 text-slate-900"
+                      className="min-h-[36px] px-2.5 py-1.5 rounded-lg border border-slate-300 w-36 font-mono disabled:bg-slate-50 text-slate-900"
                     />
                   </td>
                   <td className="px-3 py-2.5">

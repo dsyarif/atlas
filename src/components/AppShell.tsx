@@ -16,6 +16,7 @@ import {
   Menu,
   PanelLeftClose,
   PanelLeftOpen,
+  RefreshCw,
   Send,
   Settings,
   ShieldAlert,
@@ -92,6 +93,9 @@ const SDG_MANDATES: {
 export function AppShell({ children }: { children: React.ReactNode }) {
   const {
     hydrated,
+    dataSource,
+    isSyncing,
+    refreshFromCloud,
     db,
     currentUser,
     activePeriod,
@@ -109,6 +113,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [username, setUsername] = useState("");
   const [pin, setPin] = useState("");
   const [showPin, setShowPin] = useState(false);
+  const [loggingIn, setLoggingIn] = useState(false);
   const [loginError, setLoginError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -160,15 +165,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   }
 
   if (!currentUser) {
-    const handleLogin = (e: React.FormEvent) => {
+    const handleLogin = async (e: React.FormEvent) => {
       e.preventDefault();
-      const res = login(username, pin);
-      if (!res.ok) {
-        setLoginError(res.error ?? "Gagal masuk ke sistem.");
-      } else {
-        setLoginError(null);
-        setUsername("");
-        setPin("");
+      setLoggingIn(true);
+      setLoginError(null);
+      try {
+        const res = await login(username, pin);
+        if (!res.ok) {
+          setLoginError(res.error ?? "Gagal masuk ke sistem.");
+        } else {
+          setLoginError(null);
+          setUsername("");
+          setPin("");
+        }
+      } finally {
+        setLoggingIn(false);
       }
     };
 
@@ -331,9 +342,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
                 <button
                   type="submit"
-                  className="w-full min-h-[44px] py-2.5 px-4 rounded-xl bg-[#0F2958] hover:bg-[#173773] text-white font-semibold text-sm transition"
+                  disabled={loggingIn}
+                  className="w-full min-h-[44px] py-2.5 px-4 rounded-xl bg-[#0F2958] hover:bg-[#173773] text-white font-semibold text-sm transition disabled:opacity-60"
                 >
-                  Masuk
+                  {loggingIn ? "Memeriksa akun..." : "Masuk"}
                 </button>
               </form>
 
@@ -451,9 +463,38 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           )}
         </div>
 
-        {/* User Info Footer */}
-        <div className="p-4 border-t border-slate-200 bg-slate-50">
-          <div className="flex items-center gap-2.5 mb-3">
+        {/* User Info & Cloud Status Footer */}
+        <div className="p-4 border-t border-slate-200 bg-slate-50 space-y-3">
+          <div className="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-[11px]">
+            <div className="flex items-center gap-1.5 font-semibold text-slate-700">
+              <span
+                className={`w-2 h-2 rounded-full ${
+                  dataSource === "supabase" ? "bg-emerald-600" : "bg-amber-500"
+                }`}
+                aria-hidden="true"
+              />
+              <span>
+                {dataSource === "supabase" ? "Supabase Cloud" : "Lokal (Offline)"}
+              </span>
+            </div>
+            {dataSource === "supabase" && (
+              <button
+                type="button"
+                onClick={() => void refreshFromCloud()}
+                disabled={isSyncing}
+                aria-label="Sinkronkan data dari Supabase"
+                title="Sinkronkan data terbaru"
+                className="p-1 rounded hover:bg-slate-100 text-slate-700 disabled:opacity-50"
+              >
+                <RefreshCw
+                  className={`w-3.5 h-3.5 ${isSyncing ? "animate-spin" : ""}`}
+                  aria-hidden="true"
+                />
+              </button>
+            )}
+          </div>
+
+          <div className="flex items-center gap-2.5">
             <div className="w-8 h-8 rounded-full bg-sky-100 text-[#0F2958] flex items-center justify-center shrink-0">
               <ShieldCheck className="w-4 h-4" aria-hidden="true" />
             </div>

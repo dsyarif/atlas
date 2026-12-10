@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "ind-01",
+    "no": 1,
+    "kode": "5.5.2*",
+    "goalCode": "05",
+    "goalName": "Mencapai Keseteraan Gender Dan Memperdayakan Kaum Perempuan",
+    "indikatorKota": "Perempuan sebagai Tenaga Manajer, Profesional, Administrasi, Teknisi",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Perempuan di posisi kepemimpinan pemerintah (Menteri, Gubernur, Bupati, Walikota, Eselon I-II) dibagi dengan jumlah seluruh jabatan pemerintah (Menteri, Gubernur, Bupati, Walikota, Eselon I-II) dinyatakan dalam satuan persen (%).",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Persen",
+    "bidang": "Bidang MP",
+    "defPembilang": "Perempuan di posisi kepemimpinan pemerintah (Menteri, Gubernur, Bupati, Walikota, Eselon I-II)",
+    "defPenyebut": "Jumlah seluruh jabatan pemerintah (Menteri, Gubernur, Bupati, Walikota, Eselon I-II)",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "58.14%",
+      "pembilang2024": 1825,
+      "penyebut2024": 3139,
+      "koreksiPembilang2024": 4,
+      "koreksiPenyebut2024": 33
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 4,
+        "penyebut": 33,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 5,
+        "penyebut": 33,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 5,
+        "penyebut": 33,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 5,
+        "penyebut": 33,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 4,
+        "penyebut": 33,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 1,
+        "penyebut": 33,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 4,
+        "penyebut": 32,
+        "qualitative": null,
+        "keteranganPembilang": "Walikota=0,Eselon II=4 (Bu miji, puji, bety, lili)",
+        "keteranganPenyebut": "walikota=1, Eselon II=31",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-02",
+    "no": 2,
+    "kode": "5.A.1",
+    "goalCode": "05",
+    "goalName": "Mencapai Keseteraan Gender Dan Memperdayakan Kaum Perempuan",
+    "indikatorKota": "Rasio Gender Pegawai Pemda yg baru ditempatkan pada tahun pelaporan",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Persentase pegawai Pemda baru gender perempuan per total pegawai Pemda baru ditempatkan pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Persen",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Pegawai Pemda baru gender perempuan",
+    "defPenyebut": "Total pegawai Pemda baru ditempatkan",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "67.15",
+      "pembilang2024": 92,
+      "penyebut2024": 137,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 92,
+        "penyebut": 137,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 100,
+        "penyebut": 200,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 125,
+        "penyebut": 250,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-03",
+    "no": 3,
+    "kode": "5.A.2",
+    "goalCode": "05",
+    "goalName": "Mencapai Keseteraan Gender Dan Memperdayakan Kaum Perempuan",
+    "indikatorKota": "Jumlah pegawai baru yang termasuk kelompok rentan yang ditempatkan di PEMDA pada tahun pelaporan",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Persentase kelompok disabilitas yang baru direkrut terhadap total pegawai Pemda baru di rekrut pada tahun pelaporan",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Persen",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Kelompok disabilitas yang baru direkrut",
+    "defPenyebut": "Pegawai Pemda baru di rekrut",
+    "baseline2024": {
+      "target2024": 0,
+      "capaian2024": "0.00",
+      "pembilang2024": 0,
+      "penyebut2024": 0,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 0,
+        "penyebut": 150,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 1,
+        "penyebut": 200,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 1,
+        "penyebut": 250,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-04",
+    "no": 4,
+    "kode": "5.B.1",
+    "goalCode": "05",
+    "goalName": "Mencapai Keseteraan Gender Dan Memperdayakan Kaum Perempuan",
+    "indikatorKota": "% PNS dan CPNS pegawai perempuan yang mengambil cuti melahirkan",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Persentase pegawai perempuan yang mengambil cuti melahirkan terhadap total pegawai perempuan yang memperoleh hak cuti",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Persen",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Pegawai perempuan yang mengambil cuti melahirkan",
+    "defPenyebut": "Total pegawai perempuan yang memperoleh hak cuti",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "6.19%",
+      "pembilang2024": 92,
+      "penyebut2024": 1487,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 92,
+        "penyebut": 1487,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 38,
+        "penyebut": 2525,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 38,
+        "penyebut": 2481,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 37,
+        "penyebut": 2425,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 37,
+        "penyebut": 2464,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 40,
+        "penyebut": 2527,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 42,
+        "penyebut": 1319,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-05",
+    "no": 5,
+    "kode": "8.B.1",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "PNS, perempuan dan laki-laki",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total PNS perempuan dan laki-laki ditempatkan di kota pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Orang",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Total PNS perempuan",
+    "defPenyebut": "Total PNS Laki-laki",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": 2671,
+      "pembilang2024": 1184,
+      "penyebut2024": 1487,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 1184,
+        "penyebut": 1487,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 1356,
+        "penyebut": 1038,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 1312,
+        "penyebut": 978,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 1256,
+        "penyebut": 922,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 1295,
+        "penyebut": 974,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 1358,
+        "penyebut": 1060,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 1401,
+        "penyebut": 1073,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-06",
+    "no": 6,
+    "kode": "8.B.2",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "ASN, perempuan dan laki-laki",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total ASN perempuan dan laki-laki ditempatkan di kota pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Orang",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Total ASN perempuan",
+    "defPenyebut": "Total ASN Laki-laki",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": 3139,
+      "pembilang2024": 1314,
+      "penyebut2024": 1825,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 1314,
+        "penyebut": 1825,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 2525,
+        "penyebut": 2891,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 2481,
+        "penyebut": 2831,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 2425,
+        "penyebut": 2775,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 2464,
+        "penyebut": 2827,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 2527,
+        "penyebut": 2913,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 2530,
+        "penyebut": 2893,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-07",
+    "no": 7,
+    "kode": "8.C.1",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Jumlah pekerja yang bukan pegawai (tenaga ahli, non tenaga ahli, magang): - tenaga ahli, perempuan dan laki-laki",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total tenaga ahli perempuan dan laki-laki direkrut oleh pemerintah kota/UPT pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Orang",
+    "bidang": "Belum Ditentukan",
+    "defPembilang": "Total tenaga ahli perempuan",
+    "defPenyebut": "Total tenaga ahli laki-laki",
+    "baseline2024": {
+      "target2024": 0,
+      "capaian2024": 0,
+      "pembilang2024": 0,
+      "penyebut2024": 0,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-08",
+    "no": 8,
+    "kode": "8.C.2",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Jumlah pekerja yang bukan pegawai (tenaga ahli, non tenaga ahli, magang): - non-tenaga ahli, perempuan dan laki-laki",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total non-tenaga ahli perempuan dan laki-laki direkrut oleh pemerintah kota/UPT pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Orang",
+    "bidang": "Belum Ditentukan",
+    "defPembilang": "Total non-tenaga ahli perempuan",
+    "defPenyebut": "Total non-tenaga ahli laki-laki",
+    "baseline2024": {
+      "target2024": 0,
+      "capaian2024": 0,
+      "pembilang2024": 0,
+      "penyebut2024": 0,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-09",
+    "no": 9,
+    "kode": "8.C.3",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Jumlah pekerja yang bukan pegawai (tenaga ahli, non tenaga ahli, magang): - magang, perempuan dan laki-laki",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total magang perempuan dan laki-laki direkrut oleh pemerintah kota/UPT pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Orang",
+    "bidang": "Belum Ditentukan",
+    "defPembilang": "Total Magang perempuan",
+    "defPenyebut": "Total Magang laki-laki",
+    "baseline2024": {
+      "target2024": 0,
+      "capaian2024": 0,
+      "pembilang2024": 0,
+      "penyebut2024": 0,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 219,
+        "penyebut": 649,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 479,
+        "penyebut": 358,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-10",
+    "no": 10,
+    "kode": "8.D.1.1",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Rata-rata upah pegawai CPNS berdasarkan jenis kelamin (Laki-Laki)",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total jumlah upah CPNS laki-laki yang direkrut dibagi dengan total pegawai CPNS laki-laki yang direkrut pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Rupiah",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Total jumlah upah CPNS laki-laki yang direkrut",
+    "defPenyebut": "Total pegawai CPNS laki-laki yang direkrut",
+    "baseline2024": {
+      "target2024": 0,
+      "capaian2024": 3044800,
+      "pembilang2024": null,
+      "penyebut2024": null,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 160456320,
+        "penyebut": 72,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 232856000,
+        "penyebut": 100,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 303570000,
+        "penyebut": 125,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-11",
+    "no": 11,
+    "kode": "8.D.1.2",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Rata-rata upah pegawai CPNS berdasarkan jenis kelamin (Perempuan)",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total jumlah upah CPNS perempuan yang direkrut dibagi dengan total pegawai CPNS perempuan yang direkrut pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Rupiah",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Total jumlah upah CPNS perempuan yang direkrut",
+    "defPenyebut": "Total pegawai CPNS perempuan yang direkrut",
+    "baseline2024": {
+      "target2024": 0,
+      "capaian2024": 0,
+      "pembilang2024": 0,
+      "penyebut2024": 0,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 184096614,
+        "penyebut": 78,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 236021300,
+        "penyebut": 100,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 295026625,
+        "penyebut": 125,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-12",
+    "no": 12,
+    "kode": "8.D.2.1",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Rata-rata upah pegawai Pegawai ASN berdasarkan jenis kelamin (Laki-Laki)",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total jumlah upah ASN laki-laki yang direkrut dibagi dengan total pegawai ASN laki-laki yang direkrut pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Rupiah",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Total jumlah upah ASN laki-laki yang direkrut",
+    "defPenyebut": "Total pegawai ASN laki-laki yang direkrut",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": 3815623,
+      "pembilang2024": null,
+      "penyebut2024": null,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 6793121736,
+        "penyebut": 2952,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-13",
+    "no": 13,
+    "kode": "8.D.2.2",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Rata-rata upah pegawai Pegawai ASN berdasarkan jenis kelamin (Perempuan)",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Total jumlah upah ASN perempuan yang direkrut dibagi dengan total pegawai ASN perempuan yang direkrut pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Rupiah",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Total jumlah upah ASN Perempuan yang direkrut",
+    "defPenyebut": "Total pegawai ASN Perempuan yang direkrut",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": 3839604,
+      "pembilang2024": null,
+      "penyebut2024": null,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 5712083157,
+        "penyebut": 2573,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 0,
+        "penyebut": 0,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-14",
+    "no": 14,
+    "kode": "8.E.1",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Rasio Gender Walikota, Wakil Walikota, Sekda",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Perbandingan laki-laki dengan perempuan pada tingkat Walikota, wakil Walikota, dan Sekda pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Rasio",
+    "bidang": "Bidang MP",
+    "defPembilang": "Walikota, Wakil Walikota, dan Sekda bergender Laki-laki",
+    "defPenyebut": "Walikota, Wakil Walikota, dan Sekda bergender Perempuan",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "3:0",
+      "pembilang2024": 3,
+      "penyebut2024": 0,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 3,
+        "penyebut": 0,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 2,
+        "penyebut": 1,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 2,
+        "penyebut": 1,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 2,
+        "penyebut": 1,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 2,
+        "penyebut": 1,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 2,
+        "penyebut": 1,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 2,
+        "penyebut": 1,
+        "qualitative": null,
+        "keteranganPembilang": "Walikota=1, Sekda=1",
+        "keteranganPenyebut": "Wakil Walikota=1",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-15",
+    "no": 15,
+    "kode": "8.E.2",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Rasio Gender Kepala Dinas",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Jumlah laki-laki yang menjabat sebagai kepala dinas pada tahun pelaporan dibandingkan dengan jumlah perempuan yang menjabat sebagai kepala dinas pada tahun pelaporan.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Rasio",
+    "bidang": "Bidang MP",
+    "defPembilang": "Kepala Dinas bergender Laki-laki",
+    "defPenyebut": "Kepala Dinas bergender Perempuan",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "18 : 4",
+      "pembilang2024": 18,
+      "penyebut2024": 4,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 18,
+        "penyebut": 4,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 28,
+        "penyebut": 4,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 24,
+        "penyebut": 4,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 23,
+        "penyebut": 4,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 21,
+        "penyebut": 4,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 20,
+        "penyebut": 3,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 27,
+        "penyebut": 4,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "(Bu miji, puji, bety, lili)",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-16",
+    "no": 16,
+    "kode": "8.E.3",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Kelompok disabilitas",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Persentase pegawai disabilitas terhadap keseluruhan pegawai Pemda",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Persen",
+    "bidang": "Bidang PIP",
+    "defPembilang": "Jumlah Pegawai disabilitas",
+    "defPenyebut": "Jumlah Keseluruhan pegawai Pemda",
+    "baseline2024": {
+      "target2024": "0.35%",
+      "capaian2024": "0.19%",
+      "pembilang2024": 6,
+      "penyebut2024": 3139,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 6,
+        "penyebut": 3139,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 0,
+        "penyebut": 5416,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 0,
+        "penyebut": 5312,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 0,
+        "penyebut": 5200,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 0,
+        "penyebut": 5291,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 0,
+        "penyebut": 5440,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 9,
+        "penyebut": 5423,
+        "qualitative": null,
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-17",
+    "no": 17,
+    "kode": "8.F.1",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Organisasi memiliki sistem tunjangan, jaminan kesehatan, asuransi jiwa, prokes, pelatihan",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Sistem tunjangan adalah tambahan yang diberikan di luar gaji pokok (pada indikator ini terkait keselamatan dan kesehatan kerja).",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Ada/Tidak Ada",
+    "bidang": "Renval",
+    "defPembilang": null,
+    "defPenyebut": null,
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "Ada",
+      "pembilang2024": null,
+      "penyebut2024": null,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada"
+      },
+      "2026": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Tidak Ada"
+      },
+      "2027": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Tidak Ada"
+      },
+      "2028": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Tidak Ada"
+      },
+      "2029": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Tidak Ada"
+      },
+      "2030": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Tidak Ada"
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada",
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": ""
+      }
+    }
+  },
+  {
+    "id": "ind-18",
+    "no": 18,
+    "kode": "8.G.1",
+    "goalCode": "08",
+    "goalName": "Meningkatkan Pertumbuhan Ekonomi Yg Insklusif Dan Berkelanjutan, Kesempatan Kerja Yg Produktif & Menyeluruh, Serta Pekerjaan Yg Layak Untuk Semua",
+    "indikatorKota": "Ada pelatihan simulasi keadaan gawat darurat kepada pegawai",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Keadaan gawat darurat yang dimaksud dan diberikan pelatihan kepada pegawai antara lain pelatihan penanganan kecelakaan, kebakaran (cara menggunakan APAR / Alat Pemadam Kebakaran), gempa, dan lain sebagainya.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Ada/Tidak Ada",
+    "bidang": "Bidang Bangkom",
+    "defPembilang": null,
+    "defPenyebut": null,
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "Ada",
+      "pembilang2024": null,
+      "penyebut2024": null,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada"
+      },
+      "2026": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Tidak Ada"
+      },
+      "2027": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada"
+      },
+      "2028": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada"
+      },
+      "2029": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada"
+      },
+      "2030": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada"
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": null,
+        "penyebut": null,
+        "qualitative": "Ada",
+        "keteranganPembilang": "",
+        "keteranganPenyebut": "",
+        "keteranganUmum": "Pelatihan Dasar Penanggulangan Bencana bagi ASN dengan jumlah peserta 207 orang"
+      }
+    }
+  },
+  {
+    "id": "ind-19",
+    "no": 19,
+    "kode": "16.7.1.(b)",
+    "goalCode": "16",
+    "goalName": "Perdamaian, Keadilan Dan Kelembagaan Yang Kokoh",
+    "indikatorKota": "Persentase perempuan pada jabatan eselon I,II",
+    "scopeTag": "-- Global --",
+    "definisiOperasional": "Jumlah perempuan sebagai pengambil keputusan di lembaga eksekutif (eselon I dan II) dibagi dengan jumlah seluruh pengambil keputusan di lembaga eksekutif (eselon I dan II) dikalikan 100%.",
+    "sumberData": "BKPSDM/ AULIA NAILUFAR, S.E.",
+    "tipeCapaian": "Semakin Tinggi Semakin Baik",
+    "satuan": "Persen",
+    "bidang": "Bidang MP",
+    "defPembilang": "Jumlah perempuan sebagai pengambil keputusan di lembaga eksekutif (eselon I dan II)",
+    "defPenyebut": "Jumlah seluruh pengambil keputusan di lembaga eksekutif (eselon I dan II)",
+    "baseline2024": {
+      "target2024": "PM",
+      "capaian2024": "14.29%",
+      "pembilang2024": 4,
+      "penyebut2024": 28,
+      "koreksiPembilang2024": null,
+      "koreksiPenyebut2024": null
+    },
+    "targets": {
+      "2025": {
+        "pembilang": 4,
+        "penyebut": 28,
+        "qualitative": null
+      },
+      "2026": {
+        "pembilang": 4,
+        "penyebut": 29,
+        "qualitative": null
+      },
+      "2027": {
+        "pembilang": 4,
+        "penyebut": 23,
+        "qualitative": null
+      },
+      "2028": {
+        "pembilang": 4,
+        "penyebut": 23,
+        "qualitative": null
+      },
+      "2029": {
+        "pembilang": 4,
+        "penyebut": 21,
+        "qualitative": null
+      },
+      "2030": {
+        "pembilang": 3,
+        "penyebut": 20,
+        "qualitative": null
+      }
+    },
+    "realisasi": {
+      "2026-S1": {
+        "pembilang": 4,
+        "penyebut": 31,
+        "qualitative": null,
+        "keteranganPembilang": "(Bu miji, puji, bety, lili)",
+        "keteranganPenyebut": "eselon II=31",
+        "keteranganUmum": ""
+      }
+    }
+  }
+]
